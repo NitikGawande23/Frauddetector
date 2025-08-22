@@ -1,0 +1,25 @@
+Name,Email,Password,Location,Amount,PaymentMethod,Fraud
+Nitika,nitikagawandeipi1@gmail.com,pass123,New York,120,Card Swipe,No
+Nitika,nitikagawandeipi1@gmail.com,pass123,New York,80,Online,No
+Nitika,nitikagawandeipi1@gmail.com,pass123,Phoenix,600,NFC,Yes
+Nitika,nitikagawandeipi1@gmail.com,pass123,Los Angeles,550,UPI,Yes
+Nitika,nitikagawandeipi1@gmail.com,pass123,New York,90,UPI,No
+Nitika,nitikagawandeipi1@gmail.com,pass123,Phoenix,300,Online,No
+Nitika,nitikagawandeipi1@gmail.com,pass123,Houston,700,Card Swipe,Yes
+Nitika,nitikagawandeipi1@gmail.com,pass123,New York,200,Online,No
+Nitika,nitikagawandeipi1@gmail.com,pass123,Phoenix,450,Online,No
+Nitika,nitikagawandeipi1@gmail.com,pass123,Chicago,800,UPI,Yes
+Nitika,nitikagawandeipi1@gmail.com,pass123,New York,150,Card Swipe,No
+Nitika,nitikagawandeipi1@gmail.com,pass123,Phoenix,520,NFC,Yes
+Nitika,nitikagawandeipi1@gmail.com,pass123,Los Angeles,400,Online,No
+Nitika,nitikagawandeipi1@gmail.com,pass123,Chicago,100,UPI,No
+Nitika,nitikagawandeipi1@gmail.com,pass123,Phoenix,600,Card Swipe,Yes
+Nitika,nitikagawandeipi1@gmail.com,pass123,Houston,480,Online,No
+Nitika,nitikagawandeipi1@gmail.com,pass123,New York,250,Card Swipe,No
+Nitika,nitikagawandeipi1@gmail.com,pass123,Los Angeles,510,NFC,Yes
+Nitika,nitikagawandeipi1@gmail.com,pass123,Phoenix,350,Online,No
+Nitika,nitikagawandeipi1@gmail.com,pass123,Chicago,650,UPI,Yes
+Nitika,nitikagawandeipi1@gmail.com,pass123,Houston,500,Card Swipe,No
+Nitika,nitikagawandeipi1@gmail.com,pass123,New York,550,UPI,No
+Nitika,nitikagawandeipi1@gmail.com,pass123,Phoenix,490,Online,No
+Nitika,nitikagawandeipi1@gmail.com,pass123,Los Angeles,520,NFC,Yes
