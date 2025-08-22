@@ -20,8 +20,8 @@ users_df = pd.read_csv("fraud_dataset.csv")[['Name','Email','Password']].drop_du
 otp_store = {}
 
 
-EMAIL_ADDRESS = "nikkiswift198912@gmail.com"       
-EMAIL_APP_PASSWORD = "vuazbawqpzrihyyv"    
+EMAIL_ADDRESS = "xyz@gmail.com"       
+EMAIL_APP_PASSWORD = "xxxxyyyyzzz"    
 
 
 def send_email_otp(email, otp):
